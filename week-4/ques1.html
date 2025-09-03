@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html ng-app="userInfoApp">
+<head>
+    <title>User Information Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            width: 60%;
+            margin: 30px auto;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            background-color: #fff;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .section-header {
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            color: #333;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #555;
+        }
+        .form-group input {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+            font-size: 1em;
+        }
+        .full-info {
+            margin-top: 10px;
+            font-style: italic;
+            color: #777;
+        }
+        hr {
+            margin: 40px 0;
+            border: 0;
+            border-top: 1px solid #ddd;
+        }
+    </style>
+</head>
+<body ng-controller="MainController">
+
+    <div class="container">
+
+        <h2>User Information Form</h2>
+        
+        
+        <div ng-controller="PersonalInfoController">
+            <div class="section-header">Personal Information</div>
+            <div class="form-group">
+                <label for="firstName">First Name:</label>
+                <input type="text" id="firstName" ng-model="personalInfo.firstName" required>
+            </div>
+            <div class="form-group">
+                <label for="lastName">Last Name:</label>
+                <input type="text" id="lastName" ng-model="personalInfo.lastName" required>
+            </div>
+            <div class="full-info">
+                <strong>Full Name:</strong> {{personalInfo.firstName}} {{personalInfo.lastName}}
+            </div>
+        </div>
+
+        <hr>
+
+        <div ng-controller="ContactInfoController">
+            <div class="section-header">Contact Information</div>
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" ng-model="contactInfo.email" required>
+            </div>
+            <div class="form-group">
+                <label for="phone">Phone:</label>
+                <input type="text" id="phone" ng-model="contactInfo.phone" required>
+            </div>
+            <div class="full-info">
+                <strong>Email:</strong> {{contactInfo.email}}<br>
+                <strong>Phone:</strong> {{contactInfo.phone}}
+            </div>
+        </div>
+
+    </div>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+    <script>
+        var app = angular.module('userInfoApp', []);
+
+        app.controller('MainController', function($scope) {
+           
+        });
+
+        app.controller('PersonalInfoController', function($scope) {
+            $scope.personalInfo = {
+                firstName: '',
+                lastName: ''
+            };
+        });
+
+        app.controller('ContactInfoController', function($scope) {
+            $scope.contactInfo = {
+                email: '',
+                phone: ''
+            };
+        });
+    </script>
+</body>
+</html>

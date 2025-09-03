@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html ng-app="filterApp">
+<head>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+</head>
+<body ng-controller="FilterController">
+    <h3>Student List</h3>
+    <input type="text" ng-model="searchQuery" placeholder="Filter by name"><br><br>
+    <table border="1">
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Grade</th>
+            <th>City</th>
+        </tr>
+        <tr ng-repeat="student in students | filter: { name: searchQuery }">
+            <td>{{ student.name }}</td>
+            <td>{{ student.age }}</td>
+            <td>{{ student.grade }}</td>
+            <td>{{ student.city }}</td>
+        </tr>
+    </table>
+
+    <script>
+        var app = angular.module('filterApp', []);
+        app.controller('FilterController', function($scope) {
+            $scope.students = [
+                { name: 'Alice', age: 20, grade: 'A', city: 'New York' },
+                { name: 'Bob', age: 22, grade: 'B', city: 'Los Angeles' },
+                { name: 'Charlie', age: 21, grade: 'A', city: 'Chicago' },
+                { name: 'David', age: 23, grade: 'C', city: 'Houston' }
+            ];
+        });
+    </script>
+</body>
+</html>

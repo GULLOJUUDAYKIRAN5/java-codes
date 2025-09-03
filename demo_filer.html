@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="http://ajax.googleapis.com/ajax/libs/angularjs/1.6.9/angular.min.js"></script>
+
+</head>
+<body ng-app="filter" ng-controller="filterCtrl">
+    <h2> original:{{text}}</h2>
+    <h1>uppercase:{{text}}</h1>
+    <script>
+        var app=angular.module('filter',[]);
+        app.controller('filterCtrl',function($scope){
+            $scope.text="uday";
+        });
+    </script>
+</body>
+</html>

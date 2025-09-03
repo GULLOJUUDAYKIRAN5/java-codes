@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="http://ajax.googleapis.com/ajax/libs/angularjs/1.6.9/angular.min.js"></script>
+
+</head>
+<body ng-app="bindapp" ng-controller="bindingCtrl">    
+   name <input type="text" ng-model="name">
+    <h2> hello {{name}}</h2>
+    <script>
+        var app=angular.module('bindapp',[]);
+        app.controller('bindingCtrl',function($scope)
+        {
+            $scope.name="angularjs";
+        });
+    </script>
+</body>
+</html>

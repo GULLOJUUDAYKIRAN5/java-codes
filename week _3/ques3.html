@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html ng-app="studentApp">
+<head>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+</head>
+<body ng-controller="StudentController">
+    <h3>Student Details</h3>  
+    <ul>
+        <li ng-repeat="student in students">Name: {{ student.name }}, CGPA: {{ student.cgpa }}</li>
+    </ul>
+    <p>Total number of students: {{ students.length }}</p>
+
+    <script>
+        var app = angular.module('studentApp', []);
+        app.controller('StudentController', function($scope) {
+            $scope.students = [
+                { name: 'Alice', cgpa: 3.5 },
+                { name: 'Bob', cgpa: 3.8 },
+                { name: 'Charlie', cgpa: 3.2 }
+            ];
+        });
+    </script>
+</body>
+</html>

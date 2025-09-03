@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="http://ajax.googleapis.com/ajax/libs/angularjs/1.6.9/angular.min.js"></script>
+<style>
+    body{
+        text-align: center;
+        background-color: burlywood;
+    }
+    #name{
+        text-align: center;
+        height: 250px;
+          width: 250px;
+          padding-top: 75px;
+          background-color: aqua;
+          border-radius:75px;
+          margin-left: 40%;
+
+       }
+    </style>
+</head>
+<body>
+    <div id="name"ng-app="">
+        <h1><u>LOGIN</u></h1>
+    <p class="net"><input type="email"  ng-model="email" placeholder="enter your mail"</p>
+    <p><input type="password" ng-model="pass" placeholder="enter your password"</p><br><br>
+    <a href="ques1.html"><button type="submit" >login</button></a>
+    <h1> hello {{email}}</h1>
+</div>
+</body>
+</html>

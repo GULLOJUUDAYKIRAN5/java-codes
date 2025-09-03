@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en" ng-app="registrationApp">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Registration Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            width: 50%;
+            margin: 0 auto;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            background-color: #f9f9f9;
+        }
+
+        h2, h3 {
+            text-align: center;
+        }
+
+        label {
+            display: inline-block;
+            width: 100px;
+        }
+
+        input, select {
+            padding: 5px;
+            margin-bottom: 10px;
+            width: 200px;
+        }
+
+        hr {
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>User Registration Form</h2>
+        
+     
+        <div ng-controller="UserDetailsController">
+            <h3>User Details</h3>
+            <label for="username">Username:</label>
+            <input type="text" id="username" ng-model="username"><br><br>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" ng-model="password"><br><br>
+
+          
+            <div ng-controller="ProfileInfoController">
+                <h3>Profile Information</h3>
+                <label for="age">Age:</label>
+                <input type="number" id="age" ng-model="age"><br><br>
+
+                <label for="gender">Gender:</label>
+                <select id="gender" ng-model="gender">
+                    <option value="Male">Male</option>
+                    <option value="Female">Female</option>
+                    <option value="Other">Other</option>
+                </select><br><br>
+
+             
+                <div>
+                    <h3>Summary</h3>
+                    <p><strong>Username:</strong> {{ username }}</p>
+                    <p><strong>Password:</strong> {{ password }}</p>
+                    <p><strong>Age:</strong> {{ age }}</p>
+                    <p><strong>Gender:</strong> {{ gender }}</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Include AngularJS -->
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+    <script>
+        var app = angular.module('registrationApp', []);
+
+        // Parent controller for User Details
+        app.controller('UserDetailsController', function($scope) {
+            $scope.username = '';
+            $scope.password = '';
+        });
+
+        // Nested controller for Profile Information
+        app.controller('ProfileInfoController', function($scope) {
+            $scope.age = '';
+            $scope.gender = '';
+        });
+    </script>
+</body>
+</html>

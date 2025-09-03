@@ -1,0 +1,37 @@
+body{
+    background-color:rgb(111, 27, 245) ;
+}
+
+
+#exe
+{
+    border-radius: 50px;
+    background-color: aqua;
+    height: 100px;
+    width: 100px;
+    text-align: center;
+    margin-top: 100px;
+    margin-left: 300px;
+}
+#ex
+{  
+    background-color: grey;
+    height: 100px;
+    width: 100px;
+    border-radius: 60px;
+    background-color: aqua;
+    text-align:center;
+    margin-top: 100px;
+    margin-left: 600px;
+}
+#name
+{
+    background-color: aqua;
+    height: 100px;
+    width: 100px;
+    text-align: center;
+    border-radius: 70px;
+    margin-top: 100px;
+    margin-left: 900px;
+}
+   

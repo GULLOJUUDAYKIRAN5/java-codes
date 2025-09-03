@@ -1,0 +1,29 @@
+<html>
+<script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.6.9/angular.min.js"></script>
+<body>
+
+<div ng-app="">
+    <form>
+        Obtain one Branch:
+        <input type="radio" ng-model="myVar" value=“CSE">CSE
+        <input type="radio" ng-model="myVar" value=“EEE">EEE
+        <input type="radio" ng-model="myVar" value=“Civil">Civil
+      </form>
+      <div ng-switch="myVar">
+        <div ng-switch-when=“CSE">
+           <h1>CSE</h1>
+           <p>Welcome to a world of CSE.</p>
+        </div>
+        <div ng-switch-when=“EEE">
+           <h1>EEE</h1>
+           <p>Welcome to EEE.</p>
+        </div>
+        <div ng-switch-when=“Civil">
+           <h1>Civil</h1>
+           <p>Welcome to Different Cars.</p>
+        </div>
+      </div>
+      <p>The ng-switch directive hides and shows HTML sections depending on the value of the radio buttons.</p>
+      
+</body>
+</html>

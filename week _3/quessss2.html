@@ -1,0 +1,32 @@
+<!DOCTYPE html> 
+<html ng-app="loginApp"> 
+<head> 
+    <script 
+src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js">
+ </script> 
+</head> 
+<body ng-controller="LoginController"> 
+    <h3>Login Form</h3> 
+    <form name="loginForm" ng-submit="login()" novalidate> 
+        Username: <input type="text" ng-model="username" required><br> 
+        Password: <input type="password" ng-model="password" 
+required><br> 
+        <button type="submit" ng
+disabled="loginForm.$invalid">Login</button> 
+    </form> 
+    <p>{{ message }}</p> 
+ 
+    <script> 
+        angular.module('loginApp', []) 
+        .controller('LoginController', function($scope) { 
+            $scope.login = function() { 
+                if ($scope.username === 'admin' && $scope.password === '1234') { 
+                    $scope.message = "Login Successful!"; 
+                } else { 
+                    $scope.message = "Invalid Credentials."; 
+                } 
+            }; 
+        }); 
+    </script> 
+</body> 
+</html>

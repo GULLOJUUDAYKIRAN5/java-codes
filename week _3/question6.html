@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="http://ajax.googleapis.com/ajax/libs/angularjs/1.6.9/angular.min.js"></script>
+<style>
+    body
+    {
+        text-align: center;
+        background-color: burlywood;
+    }
+    #hello
+    {
+        background-color: rgba(196, 196, 211, 0.689);
+        width: 40%;
+        margin-left: 35%;
+        padding-top: 5%;
+        border-radius: 25%;
+    }
+    #hi
+    {
+        background-color: cadetblue;
+    }
+    .dad
+    {
+        color: chocolate;
+        font-size: 35px;
+    }
+</style>
+</head>
+<body>
+    
+    <div ng-app="" id="hello">
+        <h1>ENTER THE EMPLOYEE DETAILS</h1>
+        EMP_NAME:<input type="text" ng-model="emp1" placeholder="enter your name"><br>
+        SALARY  :<input type="number" ng-model="sal1" placeholder="enter your sal"><br>
+        EMP_NAME:<input type="text" ng-model="emp2" placeholder="enter your name"><br>
+        SALARY  :<input type="sal"    ng-model="sal2" placeholder=" enter your sal"><br>
+        <div id="hi">
+            <h1>employee details</h1>
+            <p class="dad">emp name {{emp1}} and his salary is {{sal1}}</p>
+            <p class="dad">emp name {{emp2}} and his salary is {{sal2}}</p>
+
+        </div>
+    </div>
+</body>
+</html>
